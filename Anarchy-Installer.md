@@ -4,9 +4,10 @@
 
 1. Exit the installer
 2. Run other scripts (below)
-3. Run `sudo pacman -Sy`
-4. Run `sudo pacman -S pacman-mirrorlist`
-5. Run `anarchy`
+3. `sudo pacman -Sy`
+4. `sudo pacman -S pacman-mirrorlist`
+5. `sudo mv /etc/pacman.d/mirrorlist.pacnew /etc/pacman.d/mirrorlist`
+6. Run `anarchy`
 
 ## v1.3.0
 
