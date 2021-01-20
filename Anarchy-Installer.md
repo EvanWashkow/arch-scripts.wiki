@@ -3,7 +3,7 @@
 ## General
 
 1. Exit the installer
-2. Run other scripts from below
+2. Run other scripts (below)
 3. Run `sudo pacman -Sy`
 4. Run `sudo pacman -S pacman-mirrorlist`
 5. Run `anarchy`
