@@ -13,4 +13,3 @@
 2. Run `systemctl start NetworkManager`
 3. Run `nmtui`
 4. Connect to WiFi
-5. Run `anarchy`
